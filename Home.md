@@ -1,4 +1,4 @@
-> **나만의 블로그 글을 작성하고 관리할 수 있는 RESTful API.**
+> **나만의 블로그 글을 작성하고 관리할 수 있는 RESTful API.**<br>
 > **JWT와 OAuth를 활용하여 유저를 관리한다.**
 
 ## API Spec
