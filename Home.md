@@ -17,14 +17,22 @@
 * Body: {<br>
 &nbsp;&nbsp;&nbsp;&nbsp;uid: string,<br>
 &nbsp;&nbsp;&nbsp;&nbsp;name: string,<br>
-&nbsp;&nbsp;&nbsp;&nbsp;email: string,<br>
+&nbsp;&nbsp;&nbsp;&nbsp;password: string<br>
+}
+* return: Success || Error Message
+
+#### `POST /users/login`
+
+* Desc: uid/password로 로그인한다.
+* Body: {<br>
+&nbsp;&nbsp;&nbsp;&nbsp;uid: string,<br>
 &nbsp;&nbsp;&nbsp;&nbsp;password: string<br>
 }
 * return: Success || Error Message
 
 #### `POST /users/oauth`
 
-* Desc: Google OAuth를 통해 신규 User를 생성한다.
+* Desc: Google OAuth를 통해 로그인한다.
 * Body: {<br>
 &nbsp;&nbsp;&nbsp;&nbsp;authToken: string<br>
 }
@@ -35,8 +43,8 @@
 * Desc: 신규 User를 생성한다.
 * Cookie: access toekn, refresh token
 * Body: {<br>
+&nbsp;&nbsp;&nbsp;&nbsp;uid: string,<br>
 &nbsp;&nbsp;&nbsp;&nbsp;name: string,<br>
-&nbsp;&nbsp;&nbsp;&nbsp;email: string,<br>
 &nbsp;&nbsp;&nbsp;&nbsp;password: string<br>
 }
 * return: Success || Error Message
