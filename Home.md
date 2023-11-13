@@ -57,9 +57,15 @@
 
 ### Blogs
 
-#### `GET /blogs/{start}/{end}`
+#### `GET /blogs`
 
-* Desc: start부터 end까지의 블로그 목록을 가져온다.
+* Desc: 가장 최신 글부터 20개의 블로그 글을 가져온다.
+* Cookie: access toekn, refresh token
+* return: Blog Array
+
+#### `GET /blogs/{blogId}`
+
+* Desc: blogId에 해당하는 글부터 20개의 블로그 글을 가져온다.
 * Cookie: access toekn, refresh token
 * return: Blog Array
 
@@ -73,7 +79,7 @@
 }
 * return: Success || Error Message
 
-#### `PATCH /blogs/{id}`
+#### `PATCH /blogs/{blogId}`
 
 * Desc: 블로그 글을 수정한다.
 * Cookie: access toekn, refresh token
@@ -83,7 +89,7 @@
 }
 * return: Success || Error Message
 
-#### `DELETE /blogs/{id}`
+#### `DELETE /blogs/{blogId}`
 
 * Desc: 블로그 글을 삭제한다.
 * Cookie: access toekn, refresh token
