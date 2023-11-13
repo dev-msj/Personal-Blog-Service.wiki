@@ -20,7 +20,11 @@
 
 ## Blog - Post / Comment / Reply
 
-### 조회
+### 조회 - Post
+
+![image](https://github.com/dev-msj/Personal-Blog-Service/assets/43961064/014a9702-867e-42a0-a340-a8af6b0df1b1)
+
+### 조회 - Comment / Reply
 
 ![image](https://github.com/dev-msj/Personal-Blog-Service/assets/43961064/fbc6d7e4-7113-443c-934f-8693a2315aa8)
 
