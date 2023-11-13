@@ -123,7 +123,7 @@
 }
 * return: Result Message
 
-#### `PATCH /posts/{postId}/comments/{commentId}`
+#### `DELETE /posts/{postId}/comments/{commentId}`
 
 * Desc: commentId에 해당하는 댓글을 삭제한다.
 * Cookie: access toekn, refresh token
