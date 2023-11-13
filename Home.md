@@ -55,7 +55,7 @@
 * Cookie: access toekn, refresh token
 * return: Result Message
 
-### posts
+### Blog
 
 #### `GET /posts`
 
@@ -149,7 +149,7 @@
 }
 * return: Result Message
 
-#### `PATCH /posts/{postId}/comments/{commentId}`
+#### `PATCH /posts/{postId}/postComments/{postCommentId}`
 
 * Desc: commentId에 해당하는 댓글을 삭제한다.
 * Cookie: access toekn, refresh token
