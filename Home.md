@@ -55,21 +55,21 @@
 * Cookie: access toekn, refresh token
 * return: Result Message
 
-### Blogs
+### postings
 
-#### `GET /blogs`
+#### `GET /postings`
 
 * Desc: 가장 최신 글부터 20개의 블로그 글을 가져온다.
 * Cookie: access toekn, refresh token
-* return: Blog Array
+* return: posting Array
 
-#### `GET /blogs/{blogId}`
+#### `GET /postings/{postingId}`
 
-* Desc: blogId에 해당하는 글부터 20개의 블로그 글을 가져온다.
+* Desc: postingId에 해당하는 글부터 20개의 블로그 글을 가져온다.
 * Cookie: access toekn, refresh token
-* return: Blog Array
+* return: posting Array
 
-#### `POST /blogs`
+#### `POST /postings`
 
 * Desc: 신규 블로그 글을 등록한다.
 * Cookie: access toekn, refresh token
@@ -79,9 +79,9 @@
 }
 * return: Result Message
 
-#### `PATCH /blogs/{blogId}`
+#### `PATCH /postings/{postingId}`
 
-* Desc: blogId에 해당하는 글을 수정한다.
+* Desc: postingId에 해당하는 글을 수정한다.
 * Cookie: access toekn, refresh token
 * Body: {<br>
 &nbsp;&nbsp;&nbsp;&nbsp;subject: string,<br>
@@ -89,28 +89,28 @@
 }
 * return: Result Message
 
-#### `DELETE /blogs/{blogId}`
+#### `DELETE /postings/{postingId}`
 
-* Desc: blogId에 해당하는 글을 삭제한다.
+* Desc: postingId에 해당하는 글을 삭제한다.
 * Cookie: access toekn, refresh token
 * return: Result Message
 
-#### `GET /blogs/{blogId}/comments`
+#### `GET /postings/{postingId}/comments`
 
-* Desc: blogId에 해당하는 댓글 목록을 가져온다.
+* Desc: postingId에 해당하는 댓글 목록을 가져온다.
 * Cookie: access toekn, refresh token
 * return: Comment Array
 
-#### `POST /blogs/{blogId}/comments`
+#### `POST /postings/{postingId}/comments`
 
-* Desc: blogId에 신규 댓글을 등록한다.
+* Desc: postingId에 신규 댓글을 등록한다.
 * Cookie: access toekn, refresh token
 * Body: {<br>
 &nbsp;&nbsp;&nbsp;&nbsp;content: string,<br>
 }
 * return: Result Message
 
-#### `PATCH /blogs/{blogId}/comments/{commentId}`
+#### `PATCH /postings/{postingId}/comments/{commentId}`
 
 * Desc: commentId에 해당하는 댓글을 수정한다.
 * Cookie: access toekn, refresh token
@@ -119,28 +119,28 @@
 }
 * return: Result Message
 
-#### `PATCH /blogs/{blogId}/comments/{commentId}`
+#### `PATCH /postings/{postingId}/comments/{commentId}`
 
 * Desc: commentId에 해당하는 댓글을 삭제한다.
 * Cookie: access toekn, refresh token
 * return: Result Message
 
-#### `GET /blogs/{blogId}/replys`
+#### `GET /postings/{postingId}/replys`
 
-* Desc: blogId에 해당하는 답글 목록을 가져온다.
+* Desc: postingId에 해당하는 답글 목록을 가져온다.
 * Cookie: access toekn, refresh token
 * return: Reply Array
 
-#### `POST /blogs/{blogId}/comments`
+#### `POST /postings/{postingId}/comments`
 
-* Desc: blogId에 신규 댓글을 등록한다.
+* Desc: postingId에 신규 댓글을 등록한다.
 * Cookie: access toekn, refresh token
 * Body: {<br>
 &nbsp;&nbsp;&nbsp;&nbsp;content: string,<br>
 }
 * return: Result Message
 
-#### `PATCH /blogs/{blogId}/comments/{commentId}`
+#### `PATCH /postings/{postingId}/comments/{commentId}`
 
 * Desc: commentId에 해당하는 댓글을 수정한다.
 * Cookie: access toekn, refresh token
@@ -149,7 +149,7 @@
 }
 * return: Result Message
 
-#### `PATCH /blogs/{blogId}/comments/{commentId}`
+#### `PATCH /postings/{postingId}/comments/{commentId}`
 
 * Desc: commentId에 해당하는 댓글을 삭제한다.
 * Cookie: access toekn, refresh token
