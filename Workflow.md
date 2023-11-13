@@ -18,7 +18,7 @@
 
 <br><br>
 
-## Blog
+## Blog - Post
 
 ### 조회
 
