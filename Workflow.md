@@ -2,7 +2,7 @@
 
 ### 회원가입
 
-![image](https://github.com/dev-msj/Personal-Blog-Service/assets/43961064/2e6a4bc3-0d6f-4d56-b347-6d620abb3656)
+![image](https://github.com/dev-msj/Personal-Blog-Service/assets/43961064/cf3fa185-469a-4071-8228-593795a59cee)
 
 ### 로그인
 
