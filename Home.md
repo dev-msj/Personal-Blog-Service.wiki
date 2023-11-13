@@ -47,13 +47,13 @@
 &nbsp;&nbsp;&nbsp;&nbsp;name: string,<br>
 &nbsp;&nbsp;&nbsp;&nbsp;password: string<br>
 }
-* return: Success || Error Message
+* return: Result Message
 
 #### `DELETE /users`
 
 * Desc: User를 삭제한다.
 * Cookie: access toekn, refresh token
-* return: Success || Error Message
+* return: Result Message
 
 ### Blogs
 
@@ -77,30 +77,84 @@
 &nbsp;&nbsp;&nbsp;&nbsp;subject: string,<br>
 &nbsp;&nbsp;&nbsp;&nbsp;content: string,<br>
 }
-* return: Success || Error Message
+* return: Result Message
 
 #### `PATCH /blogs/{blogId}`
 
-* Desc: 블로그 글을 수정한다.
+* Desc: blogId에 해당하는 글을 수정한다.
 * Cookie: access toekn, refresh token
 * Body: {<br>
 &nbsp;&nbsp;&nbsp;&nbsp;subject: string,<br>
 &nbsp;&nbsp;&nbsp;&nbsp;content: string,<br>
 }
-* return: Success || Error Message
+* return: Result Message
 
 #### `DELETE /blogs/{blogId}`
 
-* Desc: 블로그 글을 삭제한다.
+* Desc: blogId에 해당하는 글을 삭제한다.
 * Cookie: access toekn, refresh token
-* return: Success || Error Message
+* return: Result Message
 
 #### `GET /blogs/{blogId}/comments`
 
-* Desc: 블로그 글을 수정한다.
+* Desc: blogId에 해당하는 댓글 목록을 가져온다.
+* Cookie: access toekn, refresh token
+* return: Comment Array
+
+#### `POST /blogs/{blogId}/comments`
+
+* Desc: blogId에 신규 댓글을 등록한다.
 * Cookie: access toekn, refresh token
 * Body: {<br>
-&nbsp;&nbsp;&nbsp;&nbsp;subject: string,<br>
 &nbsp;&nbsp;&nbsp;&nbsp;content: string,<br>
 }
-* return: Success || Error Message
+* return: Result Message
+
+#### `PATCH /blogs/{blogId}/comments/{commentId}`
+
+* Desc: commentId에 해당하는 댓글을 수정한다.
+* Cookie: access toekn, refresh token
+* Body: {<br>
+&nbsp;&nbsp;&nbsp;&nbsp;content: string,<br>
+}
+* return: Result Message
+
+#### `PATCH /blogs/{blogId}/comments/{commentId}`
+
+* Desc: commentId에 해당하는 댓글을 삭제한다.
+* Cookie: access toekn, refresh token
+* return: Result Message
+
+#### `GET /blogs/{blogId}/replys`
+
+* Desc: blogId에 해당하는 답글 목록을 가져온다.
+* Cookie: access toekn, refresh token
+* return: Reply Array
+
+#### `POST /blogs/{blogId}/comments`
+
+* Desc: blogId에 신규 댓글을 등록한다.
+* Cookie: access toekn, refresh token
+* Body: {<br>
+&nbsp;&nbsp;&nbsp;&nbsp;content: string,<br>
+}
+* return: Result Message
+
+#### `PATCH /blogs/{blogId}/comments/{commentId}`
+
+* Desc: commentId에 해당하는 댓글을 수정한다.
+* Cookie: access toekn, refresh token
+* Body: {<br>
+&nbsp;&nbsp;&nbsp;&nbsp;content: string,<br>
+}
+* return: Result Message
+
+#### `PATCH /blogs/{blogId}/comments/{commentId}`
+
+* Desc: commentId에 해당하는 댓글을 삭제한다.
+* Cookie: access toekn, refresh token
+* return: Result Message
+
+---
+
+* Result Message: Success || Error Message
