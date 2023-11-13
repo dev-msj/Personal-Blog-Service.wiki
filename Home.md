@@ -57,7 +57,7 @@
 
 <br><br>
 
-### Blog
+### Blog - Post
 
 #### `GET /posts`
 
@@ -97,7 +97,7 @@
 * Cookie: access toekn, refresh token
 * return: Result Message
 
-<br>
+### Blog - Comment
 
 #### `GET /posts/{postId}/comments`
 
@@ -129,7 +129,7 @@
 * Cookie: access toekn, refresh token
 * return: Result Message
 
-<br>
+### Blog - Reply
 
 #### `GET /posts/{postId}/replys`
 
