@@ -18,17 +18,17 @@
 
 <br><br>
 
-## Blog - Post
+## Blog - Post / Comment / Reply
 
 ### 조회
 
-![image](https://github.com/dev-msj/Personal-Blog-Service/assets/43961064/7428c50f-fc51-4e60-8c4c-b83b0af67a0c)
+![image](https://github.com/dev-msj/Personal-Blog-Service/assets/43961064/fbc6d7e4-7113-443c-934f-8693a2315aa8)
 
 ### 생성 / 수정
 
-![image](https://github.com/dev-msj/Personal-Blog-Service/assets/43961064/31e8fbf3-a951-4bc8-be2a-a994f5c7342b)
+![image](https://github.com/dev-msj/Personal-Blog-Service/assets/43961064/2289a4bc-07f2-4db9-be39-6463b6389964)
 
 ### 삭제
 
-![image](https://github.com/dev-msj/Personal-Blog-Service/assets/43961064/23e06e10-e4e0-4ee0-9194-b0a422b9db42)
+![image](https://github.com/dev-msj/Personal-Blog-Service/assets/43961064/ae3e44e7-27c3-4359-b7a8-45678efe6e85)
 
