@@ -95,3 +95,12 @@
 * Cookie: access toekn, refresh token
 * return: Success || Error Message
 
+#### `GET /blogs/{blogId}/comments`
+
+* Desc: 블로그 글을 수정한다.
+* Cookie: access toekn, refresh token
+* Body: {<br>
+&nbsp;&nbsp;&nbsp;&nbsp;subject: string,<br>
+&nbsp;&nbsp;&nbsp;&nbsp;content: string,<br>
+}
+* return: Success || Error Message
