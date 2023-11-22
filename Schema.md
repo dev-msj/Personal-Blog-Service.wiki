@@ -1,4 +1,4 @@
-<img width="1482" alt="image" src="https://github.com/dev-msj/Personal-Blog-Service/assets/43961064/93820457-e230-42ea-8b18-2d53aaca1abb">
+<img width="1572" alt="image" src="https://github.com/dev-msj/Personal-Blog-Service/assets/43961064/8f1fcdd2-3480-49af-ab81-1ade95f85963">
 
 ### USER_AUTH
 
