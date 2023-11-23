@@ -49,7 +49,7 @@
 
 <br>
 
-### User -Info
+### Users - Info
 
 #### `GET /users/info`
 
@@ -84,7 +84,7 @@
 
 <br><br>
 
-### Blog - Post
+### Blog - Posts
 
 #### `GET /posts`
 
@@ -146,7 +146,7 @@
 
 <br>
 
-### Blog - Comment
+### Blog - Comments
 
 #### `GET /comments/{postUid}/{postId}`
 
@@ -212,7 +212,7 @@
 
 <br>
 
-### Blog - Reply
+### Blog - Replys
 
 #### `POST /replys`
 
