@@ -253,4 +253,4 @@
 ---
 
 * Result Message: Success || Error Message
-* GET 요청 uri에 노출된 pk는 암호화한다.
+* 모든 pk와 관련된 값은 암호화하여 송수신한다.
