@@ -3,56 +3,83 @@
 
 ## API Spec
 
-### Users
+### Users - Auth
 
-#### `GET /users`
-
-* Desc: User의 정보를 가져온다.
-* Cookie: access toekn, refresh token
-* return: UserInfo
-
-#### `POST /users/join`
+#### `POST /users/auth/join`
 
 * Desc: 신규 User를 생성한다.
 * Body: {<br>
 &nbsp;&nbsp;&nbsp;&nbsp;uid: string,<br>
-&nbsp;&nbsp;&nbsp;&nbsp;name: string,<br>
 &nbsp;&nbsp;&nbsp;&nbsp;password: string<br>
 }
-* return: Success || Error Message
+* return: JWT
 
-#### `POST /users/login`
+#### `POST /users/auth/login`
 
 * Desc: uid/password로 로그인한다.
 * Body: {<br>
 &nbsp;&nbsp;&nbsp;&nbsp;uid: string,<br>
 &nbsp;&nbsp;&nbsp;&nbsp;password: string<br>
 }
-* return: Success || Error Message
+* return: JWT
 
-#### `POST /users/oauth`
+#### `POST /users/auth/oauth`
 
 * Desc: Google OAuth를 통해 로그인한다.
 * Body: {<br>
 &nbsp;&nbsp;&nbsp;&nbsp;authToken: string<br>
 }
-* return: Success || Error Message
+* return: JWT
 
-#### `PATCH /users`
+#### `PATCH /users/auth/password`
 
-* Desc: 신규 User를 생성한다.
+* Desc: 비밀번호를 수정한다.
 * Cookie: access toekn, refresh token
 * Body: {<br>
-&nbsp;&nbsp;&nbsp;&nbsp;uid: string,<br>
-&nbsp;&nbsp;&nbsp;&nbsp;name: string,<br>
 &nbsp;&nbsp;&nbsp;&nbsp;password: string<br>
 }
 * return: Result Message
 
-#### `DELETE /users`
+#### `DELETE /users/auth`
 
 * Desc: User를 삭제한다.
 * Cookie: access toekn, refresh token
+* return: Result Message
+* note: delete cascade
+
+<br>
+
+### User -Info
+
+#### `GET /users/info`
+
+* Desc: User의 정보를 가져온다.
+* Cookie: access toekn, refresh token
+* return: UserInfo
+
+#### `GET /users/nickname/{nickname}`
+
+* Desc: 닉네임의 중복 여부를 확인한다.
+* Cookie: access toekn, refresh token
+* return: Boolean
+
+#### `POST /users/info`
+
+* Desc: User의 정보를 생성한다.
+* Cookie: access toekn, refresh token
+* Body: {<br>
+&nbsp;&nbsp;&nbsp;&nbsp;nickname: string,<br>
+&nbsp;&nbsp;&nbsp;&nbsp;introduce: string,<br>
+}
+* return: Result Message
+
+#### `PATCH /users/info`
+
+* Desc: User의 정보를 수정한다.
+* Cookie: access toekn, refresh token
+* Body: {<br>
+&nbsp;&nbsp;&nbsp;&nbsp;introduce: string,<br>
+}
 * return: Result Message
 
 <br><br>
@@ -61,7 +88,7 @@
 
 #### `GET /posts`
 
-* Desc: 가장 최신 글부터 20개의 블로그 글을 가져온다.
+* Desc: 가장 최신 글부터 20개의 글과 좋아요를 누른 uid 목록을 가져온다.
 * Cookie: access toekn, refresh token
 * return: post Array
 
@@ -97,71 +124,133 @@
 * Cookie: access toekn, refresh token
 * return: Result Message
 
+#### `POST /posts/likes`
+
+* Desc: 좋아요를 누른 유저를 추가한다.
+* Cookie: access toekn, refresh token
+* Body: {<br>
+&nbsp;&nbsp;&nbsp;&nbsp;postUid: string,<br>
+&nbsp;&nbsp;&nbsp;&nbsp;postId: string,<br>
+}
+* return: Result Message
+
+#### `DELETE /posts/likes`
+
+* Desc: 좋아요를 누른 유저를 삭제한다.
+* Cookie: access toekn, refresh token
+* Body: {<br>
+&nbsp;&nbsp;&nbsp;&nbsp;postUid: string,<br>
+&nbsp;&nbsp;&nbsp;&nbsp;postId: string,<br>
+}
+* return: Result Message
+
+<br>
+
 ### Blog - Comment
 
-#### `GET /posts/{postId}/comments`
+#### `GET /comments/{postUid}/{postId}`
 
-* Desc: postId에 해당하는 댓글 목록을 가져온다.
+* Desc: postId에 해당하는 댓글과 답글 목록을 가져온다.
 * Cookie: access toekn, refresh token
 * return: Comment Array
 
-#### `POST /posts/{postId}/comments`
+#### `POST /comments`
 
-* Desc: postId에 신규 댓글을 등록한다.
+* Desc: 신규 댓글을 등록한다.
 * Cookie: access toekn, refresh token
 * Body: {<br>
+&nbsp;&nbsp;&nbsp;&nbsp;postUid: string,<br>
+&nbsp;&nbsp;&nbsp;&nbsp;postId: string,<br>
 &nbsp;&nbsp;&nbsp;&nbsp;content: string,<br>
 }
 * return: Result Message
 
-#### `PATCH /posts/{postId}/comments/{commentId}`
+#### `PATCH comments`
 
-* Desc: commentId에 해당하는 댓글을 수정한다.
+* Desc: 댓글을 수정한다.
 * Cookie: access toekn, refresh token
 * Body: {<br>
+&nbsp;&nbsp;&nbsp;&nbsp;postUid: string,<br>
+&nbsp;&nbsp;&nbsp;&nbsp;postId: string,<br>
+&nbsp;&nbsp;&nbsp;&nbsp;commentId: string,<br>
 &nbsp;&nbsp;&nbsp;&nbsp;content: string,<br>
 }
 * return: Result Message
 
-#### `DELETE /posts/{postId}/comments/{commentId}`
+#### `DELETE /comments`
 
-* Desc: commentId에 해당하는 댓글을 삭제한다.
+* Desc: 댓글을 삭제한다.
 * Cookie: access toekn, refresh token
+* Body: {<br>
+&nbsp;&nbsp;&nbsp;&nbsp;postUid: string,<br>
+&nbsp;&nbsp;&nbsp;&nbsp;postId: string,<br>
+&nbsp;&nbsp;&nbsp;&nbsp;commentId: string,<br>
+}
 * return: Result Message
+
+#### `POST /comments/likes`
+
+* Desc: 좋아요를 누른 유저를 추가한다.
+* Cookie: access toekn, refresh token
+* Body: {<br>
+&nbsp;&nbsp;&nbsp;&nbsp;postUid: string,<br>
+&nbsp;&nbsp;&nbsp;&nbsp;postId: string,<br>
+&nbsp;&nbsp;&nbsp;&nbsp;commentId: string,<br>
+}
+* return: Result Message
+
+#### `DELETE /comments/likes`
+
+* Desc: 좋아요를 누른 유저를 삭제한다.
+* Cookie: access toekn, refresh token
+* Body: {<br>
+&nbsp;&nbsp;&nbsp;&nbsp;postUid: string,<br>
+&nbsp;&nbsp;&nbsp;&nbsp;postId: string,<br>
+&nbsp;&nbsp;&nbsp;&nbsp;commentId: string,<br>
+}
+* return: Result Message
+
+<br>
 
 ### Blog - Reply
 
-#### `GET /posts/{postId}/replys`
+#### `POST /replys`
 
-* Desc: postId에 해당하는 답글 목록을 가져온다.
-* Cookie: access toekn, refresh token
-* return: Reply Array
-
-#### `POST /posts/{postId}/comments/{commentId}/replys/`
-
-* Desc: postId의 commentId에 신규 답글을 등록한다.
+* Desc: 신규 답글을 등록한다. 
 * Cookie: access toekn, refresh token
 * Body: {<br>
+&nbsp;&nbsp;&nbsp;&nbsp;postUid: string,<br>
+&nbsp;&nbsp;&nbsp;&nbsp;postId: string,<br>
+&nbsp;&nbsp;&nbsp;&nbsp;commentId: string,<br>
 &nbsp;&nbsp;&nbsp;&nbsp;targetUid: string,<br>
 &nbsp;&nbsp;&nbsp;&nbsp;content: string,<br>
 }
 * return: Result Message
 
-#### `PATCH /posts/{postId}/comments/{commentId}/replys/{replyId}`
+#### `PATCH /replys`
 
-* Desc: replyId에 해당하는 댓글을 수정한다.
+* Desc: 답글을 수정한다.
 * Cookie: access toekn, refresh token
 * Body: {<br>
+&nbsp;&nbsp;&nbsp;&nbsp;postUid: string,<br>
+&nbsp;&nbsp;&nbsp;&nbsp;postId: string,<br>
+&nbsp;&nbsp;&nbsp;&nbsp;commentId: string,<br>
 &nbsp;&nbsp;&nbsp;&nbsp;content: string,<br>
 }
 * return: Result Message
 
-#### `DELETE /posts/{postId}/comments/{commentId}/replys/{replyId}`
+#### `DELETE /replys/`
 
-* Desc: replyId에 해당하는 댓글을 삭제한다.
+* Desc: 답글을 삭제한다.
 * Cookie: access toekn, refresh token
+* Body: {<br>
+&nbsp;&nbsp;&nbsp;&nbsp;postUid: string,<br>
+&nbsp;&nbsp;&nbsp;&nbsp;postId: string,<br>
+&nbsp;&nbsp;&nbsp;&nbsp;commentId: string,<br>
+}
 * return: Result Message
 
 ---
 
 * Result Message: Success || Error Message
+* GET 요청 uri에 노출된 pk는 암호화한다.
