@@ -88,7 +88,7 @@
 
 #### `GET /posts`
 
-* Desc: 가장 최신 글부터 20개의 글과 좋아요를 누른 uid 목록을 가져온다.
+* Desc: 가장 최신 글부터 20개의 글과 좋아요를 누른 nickname 목록을 가져온다.
 * Cookie: access toekn, refresh token
 * return: post Array
 
