@@ -235,6 +235,7 @@
 &nbsp;&nbsp;&nbsp;&nbsp;postUid: string,<br>
 &nbsp;&nbsp;&nbsp;&nbsp;postId: string,<br>
 &nbsp;&nbsp;&nbsp;&nbsp;commentId: string,<br>
+&nbsp;&nbsp;&nbsp;&nbsp;replyId: string,<br>
 &nbsp;&nbsp;&nbsp;&nbsp;content: string,<br>
 }
 * return: Result Message
@@ -247,6 +248,31 @@
 &nbsp;&nbsp;&nbsp;&nbsp;postUid: string,<br>
 &nbsp;&nbsp;&nbsp;&nbsp;postId: string,<br>
 &nbsp;&nbsp;&nbsp;&nbsp;commentId: string,<br>
+&nbsp;&nbsp;&nbsp;&nbsp;replyId: string,<br>
+}
+* return: Result Message
+
+#### `POST /replys/likes`
+
+* Desc: 좋아요를 누른 유저를 추가한다.
+* Cookie: access toekn, refresh token
+* Body: {<br>
+&nbsp;&nbsp;&nbsp;&nbsp;postUid: string,<br>
+&nbsp;&nbsp;&nbsp;&nbsp;postId: string,<br>
+&nbsp;&nbsp;&nbsp;&nbsp;commentId: string,<br>
+&nbsp;&nbsp;&nbsp;&nbsp;replyId: string,<br>
+}
+* return: Result Message
+
+#### `DELETE /replys/likes`
+
+* Desc: 좋아요를 누른 유저를 삭제한다.
+* Cookie: access toekn, refresh token
+* Body: {<br>
+&nbsp;&nbsp;&nbsp;&nbsp;postUid: string,<br>
+&nbsp;&nbsp;&nbsp;&nbsp;postId: string,<br>
+&nbsp;&nbsp;&nbsp;&nbsp;commentId: string,<br>
+&nbsp;&nbsp;&nbsp;&nbsp;replyId: string,<br>
 }
 * return: Result Message
 
