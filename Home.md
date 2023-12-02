@@ -86,13 +86,13 @@
 
 ### Blog - Posts
 
-#### `GET /posts`
+#### `GET /posts/all-users`
 
 * Desc: 가장 최신 글부터 20개의 글과 좋아요를 누른 nickname 목록을 가져온다.
 * Cookie: access toekn, refresh token
 * return: post Array
 
-#### `GET /posts/{page}`
+#### `GET /posts/all-users/{page}`
 
 * Desc: page 번호에 해당하는 20개의 블로그 글을 가져온다.
 * Cookie: access toekn, refresh token
