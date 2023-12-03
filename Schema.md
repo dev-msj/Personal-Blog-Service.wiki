@@ -1,4 +1,5 @@
-<img width="1572" alt="image" src="https://github.com/dev-msj/Personal-Blog-Service/assets/43961064/8f1fcdd2-3480-49af-ab81-1ade95f85963">
+![image](https://github.com/dev-msj/Personal-Blog-Service/assets/43961064/37fe6a5b-ae05-4acc-9e15-40835bfa37ca)
+
 
 ### USER_AUTH
 
@@ -11,25 +12,23 @@
 
 ### POST
 
-* POST_UID: 게시물 작성자
 * POST_ID: auto increment로 생성되는 게시물의 ID
+* POST_UID: 게시물 작성자
 * HITS: 조회수
 
 ### POST_COMMENT
 
-* POST_UID: 게시물 작성자
 * POST_ID: auto increment로 생성되는 게시물의 ID
 * COMMENT_ID: auto increment로 생성되는 댓글의 ID
-* WRITER_UID: 댓글 작성자의 UID
+* COMMENT_UID: 댓글 작성자의 UID
 
 ### REPLY_COMMENT
 
-* POST_UID: 게시물 작성자
 * POST_ID: auto increment로 생성되는 게시물의 ID
 * COMMENT_ID: auto increment로 생성되는 댓글의 ID
 * REPLY_ID: auto increment로 생성되는 답글의 ID
-* WRITER_UID: 답글 작성자의 UID
-* TARGET_UID: 답글 대상의 UID
+* REPLY_UID: 답글 작성자의 UID
+* REPLY_TARGET_UID: 답글 대상의 UID
 
 ### {POST 관련 테이블명}_LIKE
 
