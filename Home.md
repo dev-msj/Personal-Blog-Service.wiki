@@ -141,7 +141,6 @@
 * Desc: 좋아요를 누른 유저를 추가한다.
 * Cookie: access toekn, refresh token
 * Body: {<br>
-&nbsp;&nbsp;&nbsp;&nbsp;postUid: string,<br>
 &nbsp;&nbsp;&nbsp;&nbsp;postId: string,<br>
 }
 * return: Result Message
@@ -151,7 +150,6 @@
 * Desc: 좋아요를 누른 유저를 삭제한다.
 * Cookie: access toekn, refresh token
 * Body: {<br>
-&nbsp;&nbsp;&nbsp;&nbsp;postUid: string,<br>
 &nbsp;&nbsp;&nbsp;&nbsp;postId: string,<br>
 }
 * return: Result Message
