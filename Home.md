@@ -27,7 +27,7 @@
 
 * Desc: Google OAuth를 통해 로그인한다.
 * Body: {<br>
-&nbsp;&nbsp;&nbsp;&nbsp;authToken: string<br>
+&nbsp;&nbsp;&nbsp;&nbsp;credentialToken: string<br>
 }
 * return: JWT
 
